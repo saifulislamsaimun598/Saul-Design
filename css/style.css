@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #222831;
+}
+
+.container {
+    max-width: 1248px;
+}
+
+nav {
+    border-bottom: 1px solid rgba(238, 238, 238, .1);
+    padding: 30px 0 !important;
+}
+
+.nav-link {
+    font-size: 18px;
+    color: #EEEEEE;
+    font-weight: 400;
+}
+
+.nav-link:hover {
+    color: #EEEEEE;
+
+}
+
+.navbar-nav {
+    gap: 48px;
+}
+
+#hero {
+    padding-top: 163px;
+}
+
+#hero h1 {
+    font-size: 96px;
+    font-weight: 800;
+    line-height: 96px;
+    color: #EEEEEE;
+    margin-bottom: 48px;
+    margin-top: 39px;
+}
+
+#hero h1 span {
+    color: #00ADB5;
+}
+
+#hero button {
+    font-size: 18px;
+    font-weight: 800;
+    color: #EEEEEE;
+    background-color: #00ADB5;
+    border: none;
+    border-radius: 24px;
+    padding: 10px 24px;
+    text-shadow: 0 4px 4px black;
+    margin-right: 24px;
+}
+
+#hero button:hover {
+    background-color: #393E46;
+    color: #EEEEEE;
+}
+
+div h2 {
+    color: #EEEEEE;
+}
+
+div h2 samp {
+    color: #00ADB5;
+
+}
+
+p {
+    color: #EEEEEE;
+}
+        
+.lightbulb{
+width: 57px;
+margin-top: -20px;
+}
